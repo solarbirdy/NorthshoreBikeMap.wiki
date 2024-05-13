@@ -1,0 +1,7 @@
+These maps are intended to be printed as 300 DPI bitmap images. They print well on a good quality large printer, and tile reasonably well to 11x17" paper if you know what that means.
+
+As such, the Greater Northshore map would print to a physical size of roughly 28" x 13". If you wish it to fit within two 11x17 pieces of paper, you can safely trim off most of the 2 Line section, and the same amount from the Seattle section, to yield a map that will fit legibly and usefully at 11" tall, while retaining however much of the width you desire. The initial release of this map did actually fit on two pieces of 11x17 paper, but that left little enough of the 2 Line attached that I decided it wasn't as useful as it needed to be.
+
+The MEGAMAP - which is basically a corrected/improved pasteup of the three other maps - ends up poster size, at 28.5" x 26". It makes a pretty good poster if you like maps, which has a lot to do with why I made it.
+
+I have such a printout poster hanging on black foamcore on the wall right now, and doing that told me a lot about improvements I needed to make. They've been incorporated in Greater Northshore map versions 1.1 and later, but not as of this writing (May 12th 2024) into the MEGAMAP.
