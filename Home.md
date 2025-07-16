@@ -1,8 +1,12 @@
-Welcome to the NorthshoreBikeMap wiki! This project got started when - after wanting a revised King County bike map for over 10 years - the Eastside finally dropped a modern map with its 2 Line Connector release earlier this year. I noticed that it stopped even further south than I'd've expected, and while I'm a Seattle-oriented biker, I will bike east sometimes, so decided to fill in the missing areas. Thus: the Greater Northshore Bike Connector Map, so called because it connects the Seattle and Eastside bike maps.
+Welcome to the NorthshoreBikeMap wiki, covering the Greater Northshore, Slightly Greater Newcastle, and MEGAMAP bike connector maps.
+
+This project got started when - after wanting a revised King County bike map for over 10 years - the Eastside finally dropped a modern map with its 2 Line Connector release in early spring of 2024. I noticed that it stopped even further south than I'd've expected, and while I'm a Seattle-oriented biker, I will bike east sometimes, so decided to fill in the missing areas. Thus: the Greater Northshore Bike Connector Map, so called because it connects the Seattle and Eastside bike maps.
 
 It mostly uses the 2 Line Connector map visual language, not Seattle's. This isn't because I prefer that language - it's fine, I don't really care - but because I ended up mapping a lot of the northern Eastside as part of my map. The 2 Line Connector map doesn't include all of some definitively Eastside areas such as north Redmond, north Kirkland, and it has nothing of Juanita at all. So.
 
 Now it does.
+
+Below is some older stuff I guess counts as history now? I guess I was planning on using this for updates instead of the README, and that didn't happen. Lol. For current version information, please see the README.
 
 ### As of May 12, 2024, the Greater Northshore map is version 1.1.1, using bike route data set Release 1.0.
 
