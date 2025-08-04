@@ -1,4 +1,4 @@
-Welcome to the NorthshoreBikeMap wiki, covering the Greater Northshore, Slightly Greater Newcastle, and MEGAMAP bike connector maps.
+## Welcome to the NorthshoreBikeMap wiki, covering the Greater Northshore, Slightly Greater Newcastle, and MEGAMAP bike connector maps.
 
 For information on printed maps, [see the Printing page](https://github.com/solarbirdy/NorthshoreBikeMap/wiki/Resolution-and-printing).
 
