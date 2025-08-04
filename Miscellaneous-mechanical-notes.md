@@ -6,3 +6,4 @@ I brought over some visual language from both 2 Line and Northshore into Seattle
 
 The "thin" lines used to show bike lanes and bike routes are 0.25mm; the "thick" lines used to show completely separate bike routes such as Burke-Gilman are 0.75mm.
 
+My maps mostly use the 2024 2 Line Connector map visual language. Originally, this wasn't because I preferred that language. but because I ended up mapping a lot of the northern Eastside as part of my map. Since then, I have found shortcomings in the Seattle map language in particular which are addressed somewhat better, albeit imperfectly, by the 2024 2 Line language.
