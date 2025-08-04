@@ -4,7 +4,7 @@ For information on printed maps, [see the Printing page](https://github.com/sola
 
 For release updates, [see the README](https://github.com/solarbirdy/NorthshoreBikeMap/blob/main/README.md).
 
-For issues, either submit an Issue or [contact me via my blog](https://solarbird.net/blog/2024/06/17/contact-bikemap/).
+For issues, either [submit an Issue](https://github.com/solarbirdy/NorthshoreBikeMap/issues) or [contact me via my blog](https://solarbird.net/blog/2024/06/17/contact-bikemap/).
 
 ### History
 
