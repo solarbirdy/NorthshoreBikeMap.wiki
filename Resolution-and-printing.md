@@ -14,7 +14,9 @@ The MEGAMAP prints to roughly 28 3/4" x 37 1/2". It makes a pretty good poster i
 
 It's much easier, of course, to take the files to a shop and have them print them for you.
 
-The best low-cost printer I've found in Northshore is [the UPS store in downtown Kenmore](https://locations.theupsstore.com/wa/kenmore/6830-ne-bothell-wy). The MEGAMAP can be printed there at full size onto a single very large sheet of paper for $9.70 plus tax.
+The best low-cost printer I've found in Northshore is [the UPS store in downtown Kenmore](https://locations.theupsstore.com/wa/kenmore/6830-ne-bothell-wy). The MEGAMAP can be printed there at full size onto a single very large sheet of paper for $17.50 plus tax.
+
+It was $9.70 plus tax before the orange shitgibbon's tariffs, but oh well. It's still a pretty good price, just not the bargain it used to be.
 
 What you need to tell them:
 
